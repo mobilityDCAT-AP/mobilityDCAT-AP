@@ -223,8 +223,8 @@ involve setting the release values in `src/config.js`, following
 
 For any change that is not yet a release; the everyday case. Branch from
 `main`, edit under `src/`, run `mise run lint`, and open a pull request.
-`build-check.yml` builds the branch without publishing it and attaches `dist/`
-to the run for review. Merging to `main` refreshes `drafts/latest/`.
+`build-check.yml` builds the pull request without publishing it and attaches
+`dist/` to the run for review. Merging to `main` refreshes `drafts/latest/`.
 Full procedure: `PROCEDURES.md`, section [Edit the current draft](PROCEDURES.md#edit-the-current-draft).
 
 ### Publish a draft snapshot for review
@@ -313,7 +313,7 @@ build the ref and write the result to `gh-pages`.
 | `build-draft.yml` | push of a `draft/*` tag, manual run from that tag | `drafts/X.Y.Z-draft.N[.C]/` |
 | `build-release.yml` | push to `release/*`, manual run from that branch | `releases/X.Y.Z/`, and `releases/latest/` if `LATEST_RELEASE` names this version |
 | `promote-latest.yml` | manual only | sets `LATEST_RELEASE` on `main` and copies the already-built `releases/X.Y.Z/` to `releases/latest/` |
-| `build-check.yml` | push to any other branch, pull request to `main` or `release/*`, manual | nothing; `dist/` is uploaded as a run artifact |
+| `build-check.yml` | pull request to `main` or `release/*`, push to any other branch of a fork, manual | nothing; `dist/` is uploaded as a run artifact |
 
 A manual run of `build-draft.yml` or `build-release.yml` takes its version from
 the ref it runs on, so pick the `draft/*` tag or the `release/*` branch under
