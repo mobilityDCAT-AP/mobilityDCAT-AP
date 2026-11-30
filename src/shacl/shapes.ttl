@@ -282,7 +282,7 @@
   a sh:PropertyShape ;
   sh:path foaf:homepage ; sh:minCount 1 ;
   sh:name "homepage"@en ;
-  sh:description "Main web page of the mobility data portal. Raised to mandatory."@en ;
+  sh:description "Main web page of the mobility data portal. Raised to mandatory; maxCount 1 inherited from DCAT-AP."@en ;
   sh:message "Homepage is mandatory"@en ;
   sh:severity sh:Violation .
 :Catalogue_Shape_record
@@ -351,7 +351,7 @@
   a sh:PropertyShape ;
   sh:path dct:issued ; sh:minCount 1 ;
   sh:name "listing date"@en ;
-  sh:description "Date on which the metadata entry was included in the Catalogue (replaces dct:created). Raised to mandatory; the Temporal Literal datatype is inherited from DCAT-AP's DateOrDateTimeDataType shape."@en ;
+  sh:description "Date on which the metadata entry was included in the Catalogue (replaces dct:created). Raised to mandatory; maxCount 1 and the Temporal Literal datatype (DateOrDateTimeDataType shape) are inherited from DCAT-AP."@en ;
   sh:message "Listing date is mandatory"@en ;
   sh:severity sh:Violation .
 
@@ -441,7 +441,7 @@
   a sh:PropertyShape ;
   sh:path dct:accrualPeriodicity ; sh:minCount 1 ;
   sh:name "frequency"@en ;
-  sh:description "How often the delivered content is updated. Raised to mandatory."@en ;
+  sh:description "How often the delivered content is updated. Raised to mandatory; maxCount 1 inherited from DCAT-AP."@en ;
   sh:message "Frequency is mandatory"@en ;
   sh:severity sh:Violation .
 :Dataset_Shape_mobilityTheme
@@ -471,7 +471,7 @@
   a sh:PropertyShape ;
   sh:path dct:publisher ; sh:minCount 1 ;
   sh:name "publisher"@en ;
-  sh:description "Entity that publishes the dataset. Raised to mandatory."@en ;
+  sh:description "Entity that publishes the dataset. Raised to mandatory; maxCount 1 inherited from DCAT-AP."@en ;
   sh:message "Publisher is mandatory"@en ;
   sh:severity sh:Violation .
 # --- RECOMMENDED (mobility/geoDCAT properties; range in ranges.ttl, CV in mdr-vocabularies) ---
@@ -619,7 +619,7 @@
   a sh:PropertyShape ;
   sh:path dcat:accessURL ; sh:maxCount 1 ;
   sh:name "access URL"@en ;
-  sh:description "URL giving access to the Distribution. mobilityDCAT-AP adds maxCount 1."@en ;
+  sh:description "URL giving access to the Distribution. mobilityDCAT-AP adds maxCount 1; mandatory (minCount 1) inherited from DCAT-AP."@en ;
   sh:message "Access URL can appear at most once"@en ;
   sh:severity sh:Violation .
 
@@ -635,7 +635,7 @@
   a sh:PropertyShape ;
   sh:path dct:format ; sh:minCount 1 ;
   sh:name "format"@en ;
-  sh:description "Technical syntax of the delivered content. Raised to mandatory."@en ;
+  sh:description "Technical syntax of the delivered content. Raised to mandatory; maxCount 1 inherited from DCAT-AP."@en ;
   sh:message "Format is mandatory"@en ;
   sh:severity sh:Violation .
 
@@ -643,7 +643,7 @@
   a sh:PropertyShape ;
   sh:path dct:rights ; sh:minCount 1 ;
   sh:name "rights"@en ;
-  sh:description "Rights statement about intellectual property rights. Raised to mandatory."@en ;
+  sh:description "Rights statement about intellectual property rights. Raised to mandatory; maxCount 1 inherited from DCAT-AP."@en ;
   sh:message "Rights is mandatory"@en ;
   sh:severity sh:Violation .
 # --- RECOMMENDED / OPTIONAL (mobility/geoDCAT-specific) ---
