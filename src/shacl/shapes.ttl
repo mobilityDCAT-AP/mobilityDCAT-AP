@@ -271,19 +271,19 @@
     :Catalogue_Shape_otherIdentifier .
 :Catalogue_Shape_description
   a sh:PropertyShape ;
-  sh:path dct:description ; sh:minCount 1 ; sh:nodeKind sh:Literal ;
+  sh:path dct:description ;
   sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
   sh:uniqueLang true ; sh:minLength 1 ;
   sh:name "description"@en ;
   sh:description "Free-text description of the mobility data platform. Repeated for parallel language versions (§12)."@en ;
-  sh:message "Description is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:message "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
   sh:severity sh:Violation .
 :Catalogue_Shape_homepage
   a sh:PropertyShape ;
-  sh:path foaf:homepage ; sh:minCount 1 ; sh:maxCount 1 ;
+  sh:path foaf:homepage ; sh:minCount 1 ;
   sh:name "homepage"@en ;
-  sh:description "Main web page of the mobility data portal. Raised to mandatory (1..1)."@en ;
-  sh:message "Homepage is mandatory and must appear exactly once"@en ;
+  sh:description "Main web page of the mobility data portal. Raised to mandatory."@en ;
+  sh:message "Homepage is mandatory"@en ;
   sh:severity sh:Violation .
 :Catalogue_Shape_record
   a sh:PropertyShape ;
@@ -301,12 +301,12 @@
   sh:severity sh:Violation .
 :Catalogue_Shape_title
   a sh:PropertyShape ;
-  sh:path dct:title ; sh:minCount 1 ; sh:nodeKind sh:Literal ;
+  sh:path dct:title ;
   sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
   sh:uniqueLang true ; sh:minLength 1 ;
   sh:name "title"@en ;
   sh:description "Name of the mobility data portal. Repeated for parallel language versions (§12)."@en ;
-  sh:message "Title is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:message "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
   sh:severity sh:Violation .
 :Catalogue_Shape_identifier
   a sh:PropertyShape ;
@@ -349,10 +349,10 @@
 
 :CatalogueRecord_Shape_listingDate
   a sh:PropertyShape ;
-  sh:path dct:issued ; sh:minCount 1 ; sh:maxCount 1 ;
+  sh:path dct:issued ; sh:minCount 1 ;
   sh:name "listing date"@en ;
-  sh:description "Date on which the metadata entry was included in the Catalogue (replaces dct:created). Raised to mandatory (1..1); the Temporal Literal datatype is inherited from DCAT-AP's DateOrDateTimeDataType shape."@en ;
-  sh:message "Listing date is mandatory. Exactly one value must be provided"@en ;
+  sh:description "Date on which the metadata entry was included in the Catalogue (replaces dct:created). Raised to mandatory; the Temporal Literal datatype is inherited from DCAT-AP's DateOrDateTimeDataType shape."@en ;
+  sh:message "Listing date is mandatory"@en ;
   sh:severity sh:Violation .
 
 :CatalogueRecord_Shape_publisher
@@ -423,12 +423,12 @@
 # --- MANDATORY ---
 :Dataset_Shape_description
   a sh:PropertyShape ;
-  sh:path dct:description ; sh:minCount 1 ; sh:nodeKind sh:Literal ;
+  sh:path dct:description ;
   sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
   sh:uniqueLang true ; sh:minLength 1 ;
   sh:name "description"@en ;
   sh:description "Free-text description of the dataset. Repeated for parallel language versions (§12)."@en ;
-  sh:message "Description is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:message "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
   sh:severity sh:Violation .
 :Dataset_Shape_distribution
   a sh:PropertyShape ;
@@ -439,10 +439,10 @@
   sh:severity sh:Violation .
 :Dataset_Shape_accrualPeriodicity
   a sh:PropertyShape ;
-  sh:path dct:accrualPeriodicity ; sh:minCount 1 ; sh:maxCount 1 ;
+  sh:path dct:accrualPeriodicity ; sh:minCount 1 ;
   sh:name "frequency"@en ;
-  sh:description "How often the delivered content is updated. Raised to mandatory (1..1)."@en ;
-  sh:message "Frequency is mandatory. Exactly one value must be provided"@en ;
+  sh:description "How often the delivered content is updated. Raised to mandatory."@en ;
+  sh:message "Frequency is mandatory"@en ;
   sh:severity sh:Violation .
 :Dataset_Shape_mobilityTheme
   a sh:PropertyShape ;
@@ -460,19 +460,19 @@
   sh:severity sh:Violation .
 :Dataset_Shape_title
   a sh:PropertyShape ;
-  sh:path dct:title ; sh:minCount 1 ; sh:nodeKind sh:Literal ;
+  sh:path dct:title ;
   sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
   sh:uniqueLang true ; sh:minLength 1 ;
   sh:name "title"@en ;
   sh:description "Name of the dataset. Repeated for parallel language versions (§12)."@en ;
-  sh:message "Title is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:message "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
   sh:severity sh:Violation .
 :Dataset_Shape_publisher
   a sh:PropertyShape ;
-  sh:path dct:publisher ; sh:minCount 1 ; sh:maxCount 1 ;
+  sh:path dct:publisher ; sh:minCount 1 ;
   sh:name "publisher"@en ;
-  sh:description "Entity that publishes the dataset. Raised to mandatory (1..1)."@en ;
-  sh:message "Publisher is mandatory. Exactly one publisher must be provided"@en ;
+  sh:description "Entity that publishes the dataset. Raised to mandatory."@en ;
+  sh:message "Publisher is mandatory"@en ;
   sh:severity sh:Violation .
 # --- RECOMMENDED (mobility/geoDCAT properties; range in ranges.ttl, CV in mdr-vocabularies) ---
 :Dataset_Shape_georeferencingMethod
@@ -483,7 +483,7 @@
 
 :Dataset_Shape_keyword
   a sh:PropertyShape ;
-  sh:path dcat:keyword ; sh:nodeKind sh:Literal ;
+  sh:path dcat:keyword ;
   sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
   sh:minLength 1 ;
   sh:name "keyword / tag"@en ;
@@ -526,10 +526,10 @@
 
 :Dataset_Shape_identifier
   a sh:PropertyShape ;
-  sh:path dct:identifier ; sh:maxCount 1 ; sh:nodeKind sh:Literal ;
+  sh:path dct:identifier ; sh:maxCount 1 ;
   sh:name "identifier"@en ;
   sh:description "Identifier for the dataset. Restricted to 0..1 in mobilityDCAT-AP (DCAT-AP allows 0..*). SHOULD be the URI from rdf:about."@en ;
-  sh:message "Identifier must be a literal and can appear at most once"@en ;
+  sh:message "Identifier can appear at most once"@en ;
   sh:severity sh:Info .
 
 :Dataset_Shape_intendedInformationService
@@ -553,39 +553,30 @@
   a sh:NodeShape ;
   sh:targetClass dcat:DatasetSeries ;
   sh:name "Dataset Series (mobilityDCAT-AP)"@en ;
-  sh:description "A collection of datasets published separately but sharing characteristics. Reused from DCAT-AP v3; mobilityDCAT-AP raises publisher to mandatory and adds mobilityTheme."@en ;
+  sh:description "A collection of datasets published separately but sharing characteristics. Reused from DCAT-AP v3; mobilityDCAT-AP adds mobilityTheme."@en ;
   sh:property
     :DatasetSeries_Shape_description ,
-    :DatasetSeries_Shape_publisher ,
     :DatasetSeries_Shape_title ,
     :DatasetSeries_Shape_mobilityTheme .
 
 :DatasetSeries_Shape_description
   a sh:PropertyShape ;
-  sh:path dct:description ; sh:minCount 1 ; sh:nodeKind sh:Literal ;
+  sh:path dct:description ;
   sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
   sh:uniqueLang true ; sh:minLength 1 ;
   sh:name "description"@en ;
   sh:description "Free-text description of the dataset series (§12)."@en ;
-  sh:message "Description is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:message "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
   sh:severity sh:Violation .
-
-:DatasetSeries_Shape_publisher
-  a sh:PropertyShape ;
-  sh:path dct:publisher ; sh:maxCount 1 ;
-  sh:name "publisher"@en ;
-  sh:description "Entity that publishes the dataset series (0..1), as in DCAT-AP."@en ;
-  sh:message "Publisher can appear at most once"@en ;
-  sh:severity sh:Info .
 
 :DatasetSeries_Shape_title
   a sh:PropertyShape ;
-  sh:path dct:title ; sh:minCount 1 ; sh:nodeKind sh:Literal ;
+  sh:path dct:title ;
   sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
   sh:uniqueLang true ; sh:minLength 1 ;
   sh:name "title"@en ;
   sh:description "Name of the dataset series (§12)."@en ;
-  sh:message "Title is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:message "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
   sh:severity sh:Violation .
 
 :DatasetSeries_Shape_mobilityTheme
@@ -626,10 +617,10 @@
 # --- MANDATORY ---
 :Distribution_Shape_accessURL
   a sh:PropertyShape ;
-  sh:path dcat:accessURL ; sh:minCount 1 ; sh:maxCount 1 ;
+  sh:path dcat:accessURL ; sh:maxCount 1 ;
   sh:name "access URL"@en ;
-  sh:description "URL giving access to the Distribution. mobilityDCAT-AP adds maxCount 1 (1..1)."@en ;
-  sh:message "Access URL is mandatory. Exactly one must be provided"@en ;
+  sh:description "URL giving access to the Distribution. mobilityDCAT-AP adds maxCount 1."@en ;
+  sh:message "Access URL can appear at most once"@en ;
   sh:severity sh:Violation .
 
 :Distribution_Shape_mobilityDataStandard
@@ -642,18 +633,18 @@
 
 :Distribution_Shape_format
   a sh:PropertyShape ;
-  sh:path dct:format ; sh:minCount 1 ; sh:maxCount 1 ;
+  sh:path dct:format ; sh:minCount 1 ;
   sh:name "format"@en ;
-  sh:description "Technical syntax of the delivered content. Raised to mandatory (1..1)."@en ;
-  sh:message "Format is mandatory. Exactly one must be provided"@en ;
+  sh:description "Technical syntax of the delivered content. Raised to mandatory."@en ;
+  sh:message "Format is mandatory"@en ;
   sh:severity sh:Violation .
 
 :Distribution_Shape_rights
   a sh:PropertyShape ;
-  sh:path dct:rights ; sh:minCount 1 ; sh:maxCount 1 ;
+  sh:path dct:rights ; sh:minCount 1 ;
   sh:name "rights"@en ;
-  sh:description "Rights statement about intellectual property rights. Raised to mandatory (1..1)."@en ;
-  sh:message "Rights is mandatory. Exactly one rights statement must be provided"@en ;
+  sh:description "Rights statement about intellectual property rights. Raised to mandatory."@en ;
+  sh:message "Rights is mandatory"@en ;
   sh:severity sh:Violation .
 # --- RECOMMENDED / OPTIONAL (mobility/geoDCAT-specific) ---
 :Distribution_Shape_applicationLayerProtocol
@@ -666,7 +657,7 @@
 
 :Distribution_Shape_description
   a sh:PropertyShape ;
-  sh:path dct:description ; sh:nodeKind sh:Literal ;
+  sh:path dct:description ;
   sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
   sh:uniqueLang true ; sh:minLength 1 ;
   sh:name "description"@en ;
@@ -721,12 +712,12 @@
 
 :Distribution_Shape_title
   a sh:PropertyShape ;
-  sh:path dct:title ; sh:nodeKind sh:Literal ;
+  sh:path dct:title ;
   sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
   sh:uniqueLang true ; sh:minLength 1 ;
   sh:name "title"@en ;
   sh:description "Name of the Distribution (§12) (0..n). Adds EU-language-tag check over the inherited DCAT-AP constraint."@en ;
-  sh:message "Title must be a literal, must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:message "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
   sh:severity sh:Warning .
 #---------------------------------------------------------------------------
 # KIND SHAPE  (no DCAT-AP shape; Phase 6: hasEmail/fn -> 1..1)
