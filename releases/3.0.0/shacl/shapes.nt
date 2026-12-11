@@ -150,9 +150,8 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#CatalogueRecord_Shape_language> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/language> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#CatalogueRecord_Shape_language> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Violation> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#CatalogueRecord_Shape_listingDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#CatalogueRecord_Shape_listingDate> <http://www.w3.org/ns/shacl#description> "Date on which the metadata entry was included in the Catalogue (replaces dct:created). Raised to mandatory (1..1); the Temporal Literal datatype is inherited from DCAT-AP's DateOrDateTimeDataType shape."@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#CatalogueRecord_Shape_listingDate> <http://www.w3.org/ns/shacl#maxCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#CatalogueRecord_Shape_listingDate> <http://www.w3.org/ns/shacl#message> "Listing date is mandatory. Exactly one value must be provided"@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#CatalogueRecord_Shape_listingDate> <http://www.w3.org/ns/shacl#description> "Date on which the metadata entry was included in the Catalogue (replaces dct:created). Raised to mandatory; maxCount 1 and the Temporal Literal datatype (DateOrDateTimeDataType shape) are inherited from DCAT-AP."@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#CatalogueRecord_Shape_listingDate> <http://www.w3.org/ns/shacl#message> "Listing date is mandatory"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#CatalogueRecord_Shape_listingDate> <http://www.w3.org/ns/shacl#minCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#CatalogueRecord_Shape_listingDate> <http://www.w3.org/ns/shacl#name> "listing date"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#CatalogueRecord_Shape_listingDate> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/issued> .
@@ -178,18 +177,15 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_description> <http://www.w3.org/ns/shacl#description> "Free-text description of the mobility data platform. Repeated for parallel language versions (§12)."@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_description> <http://www.w3.org/ns/shacl#languageIn> _:cbed8ae4576d6521fc507b0fedb730d61e0abd98c95863e8d2579e86d7b67eba92 .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_description> <http://www.w3.org/ns/shacl#message> "Description is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_description> <http://www.w3.org/ns/shacl#minCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_description> <http://www.w3.org/ns/shacl#message> "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_description> <http://www.w3.org/ns/shacl#minLength> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_description> <http://www.w3.org/ns/shacl#name> "description"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_description> <http://www.w3.org/ns/shacl#nodeKind> <http://www.w3.org/ns/shacl#Literal> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_description> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/description> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_description> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Violation> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_description> <http://www.w3.org/ns/shacl#uniqueLang> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_homepage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_homepage> <http://www.w3.org/ns/shacl#description> "Main web page of the mobility data portal. Raised to mandatory (1..1)."@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_homepage> <http://www.w3.org/ns/shacl#maxCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_homepage> <http://www.w3.org/ns/shacl#message> "Homepage is mandatory and must appear exactly once"@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_homepage> <http://www.w3.org/ns/shacl#description> "Main web page of the mobility data portal. Raised to mandatory; maxCount 1 inherited from DCAT-AP."@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_homepage> <http://www.w3.org/ns/shacl#message> "Homepage is mandatory"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_homepage> <http://www.w3.org/ns/shacl#minCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_homepage> <http://www.w3.org/ns/shacl#name> "homepage"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_homepage> <http://www.w3.org/ns/shacl#path> <http://xmlns.com/foaf/0.1/homepage> .
@@ -225,11 +221,9 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_title> <http://www.w3.org/ns/shacl#description> "Name of the mobility data portal. Repeated for parallel language versions (§12)."@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_title> <http://www.w3.org/ns/shacl#languageIn> _:cb1e940cd16b81440f050dcdbc02ac1ccd783c11e5f820c16d9abbfb5219ea50cb2 .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_title> <http://www.w3.org/ns/shacl#message> "Title is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_title> <http://www.w3.org/ns/shacl#minCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_title> <http://www.w3.org/ns/shacl#message> "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_title> <http://www.w3.org/ns/shacl#minLength> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_title> <http://www.w3.org/ns/shacl#name> "title"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_title> <http://www.w3.org/ns/shacl#nodeKind> <http://www.w3.org/ns/shacl#Literal> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_title> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/title> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_title> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Violation> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_title> <http://www.w3.org/ns/shacl#uniqueLang> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
@@ -246,21 +240,18 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Concept_Shape_inScheme> <http://www.w3.org/ns/shacl#path> <http://www.w3.org/2004/02/skos/core#inScheme> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Concept_Shape_inScheme> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Info> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#NodeShape> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape> <http://www.w3.org/ns/shacl#description> "A collection of datasets published separately but sharing characteristics. Reused from DCAT-AP v3; mobilityDCAT-AP raises publisher to mandatory and adds mobilityTheme."@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape> <http://www.w3.org/ns/shacl#description> "A collection of datasets published separately but sharing characteristics. Reused from DCAT-AP v3; mobilityDCAT-AP adds mobilityTheme."@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape> <http://www.w3.org/ns/shacl#name> "Dataset Series (mobilityDCAT-AP)"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape> <http://www.w3.org/ns/shacl#property> <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_description> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape> <http://www.w3.org/ns/shacl#property> <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_mobilityTheme> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape> <http://www.w3.org/ns/shacl#property> <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_publisher> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape> <http://www.w3.org/ns/shacl#property> <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_title> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape> <http://www.w3.org/ns/shacl#targetClass> <http://www.w3.org/ns/dcat#DatasetSeries> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_description> <http://www.w3.org/ns/shacl#description> "Free-text description of the dataset series (§12)."@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_description> <http://www.w3.org/ns/shacl#languageIn> _:cb1509676b69cc4ab642974298e00c1ceaa2df95c24815cb7c0efde25bf701a4c59 .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_description> <http://www.w3.org/ns/shacl#message> "Description is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_description> <http://www.w3.org/ns/shacl#minCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_description> <http://www.w3.org/ns/shacl#message> "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_description> <http://www.w3.org/ns/shacl#minLength> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_description> <http://www.w3.org/ns/shacl#name> "description"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_description> <http://www.w3.org/ns/shacl#nodeKind> <http://www.w3.org/ns/shacl#Literal> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_description> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/description> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_description> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Violation> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_description> <http://www.w3.org/ns/shacl#uniqueLang> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
@@ -268,21 +259,12 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_mobilityTheme> <http://www.w3.org/ns/shacl#description> "Mobility-related theme of the dataset series (0..n)."@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_mobilityTheme> <http://www.w3.org/ns/shacl#name> "mobility theme"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_mobilityTheme> <http://www.w3.org/ns/shacl#path> <https://w3id.org/mobilitydcat-ap#mobilityTheme> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_publisher> <http://www.w3.org/ns/shacl#description> "Entity that publishes the dataset series (0..1), as in DCAT-AP."@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_publisher> <http://www.w3.org/ns/shacl#maxCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_publisher> <http://www.w3.org/ns/shacl#message> "Publisher can appear at most once"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_publisher> <http://www.w3.org/ns/shacl#name> "publisher"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_publisher> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/publisher> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_publisher> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Info> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_title> <http://www.w3.org/ns/shacl#description> "Name of the dataset series (§12)."@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_title> <http://www.w3.org/ns/shacl#languageIn> _:cb1c3ee181d8b7cb785b2635cd562ce1dd803785f7f9e18ff0407b013c1228365ec .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_title> <http://www.w3.org/ns/shacl#message> "Title is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_title> <http://www.w3.org/ns/shacl#minCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_title> <http://www.w3.org/ns/shacl#message> "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_title> <http://www.w3.org/ns/shacl#minLength> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_title> <http://www.w3.org/ns/shacl#name> "title"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_title> <http://www.w3.org/ns/shacl#nodeKind> <http://www.w3.org/ns/shacl#Literal> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_title> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/title> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_title> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Violation> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_title> <http://www.w3.org/ns/shacl#uniqueLang> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
@@ -308,9 +290,8 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape> <http://www.w3.org/ns/shacl#property> <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_transportMode> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape> <http://www.w3.org/ns/shacl#targetClass> <http://www.w3.org/ns/dcat#Dataset> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_accrualPeriodicity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_accrualPeriodicity> <http://www.w3.org/ns/shacl#description> "How often the delivered content is updated. Raised to mandatory (1..1)."@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_accrualPeriodicity> <http://www.w3.org/ns/shacl#maxCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_accrualPeriodicity> <http://www.w3.org/ns/shacl#message> "Frequency is mandatory. Exactly one value must be provided"@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_accrualPeriodicity> <http://www.w3.org/ns/shacl#description> "How often the delivered content is updated. Raised to mandatory; maxCount 1 inherited from DCAT-AP."@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_accrualPeriodicity> <http://www.w3.org/ns/shacl#message> "Frequency is mandatory"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_accrualPeriodicity> <http://www.w3.org/ns/shacl#minCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_accrualPeriodicity> <http://www.w3.org/ns/shacl#name> "frequency"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_accrualPeriodicity> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/accrualPeriodicity> .
@@ -325,11 +306,9 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_description> <http://www.w3.org/ns/shacl#description> "Free-text description of the dataset. Repeated for parallel language versions (§12)."@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_description> <http://www.w3.org/ns/shacl#languageIn> _:cb17031d78214aa7ea8bbb1edc13ba4391709f1b186417c68492b712cbc90bd3503 .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_description> <http://www.w3.org/ns/shacl#message> "Description is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_description> <http://www.w3.org/ns/shacl#minCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_description> <http://www.w3.org/ns/shacl#message> "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_description> <http://www.w3.org/ns/shacl#minLength> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_description> <http://www.w3.org/ns/shacl#name> "description"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_description> <http://www.w3.org/ns/shacl#nodeKind> <http://www.w3.org/ns/shacl#Literal> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_description> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/description> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_description> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Violation> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_description> <http://www.w3.org/ns/shacl#uniqueLang> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
@@ -351,9 +330,8 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_identifier> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_identifier> <http://www.w3.org/ns/shacl#description> "Identifier for the dataset. Restricted to 0..1 in mobilityDCAT-AP (DCAT-AP allows 0..*). SHOULD be the URI from rdf:about."@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_identifier> <http://www.w3.org/ns/shacl#maxCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_identifier> <http://www.w3.org/ns/shacl#message> "Identifier must be a literal and can appear at most once"@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_identifier> <http://www.w3.org/ns/shacl#message> "Identifier can appear at most once"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_identifier> <http://www.w3.org/ns/shacl#name> "identifier"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_identifier> <http://www.w3.org/ns/shacl#nodeKind> <http://www.w3.org/ns/shacl#Literal> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_identifier> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/identifier> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_identifier> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Info> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_intendedInformationService> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
@@ -366,7 +344,6 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_keyword> <http://www.w3.org/ns/shacl#message> "Keywords must not be empty and must have a valid EU language tag."@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_keyword> <http://www.w3.org/ns/shacl#minLength> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_keyword> <http://www.w3.org/ns/shacl#name> "keyword / tag"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_keyword> <http://www.w3.org/ns/shacl#nodeKind> <http://www.w3.org/ns/shacl#Literal> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_keyword> <http://www.w3.org/ns/shacl#path> <http://www.w3.org/ns/dcat#keyword> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_keyword> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Warning> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_mobilityTheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
@@ -381,9 +358,8 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_networkCoverage> <http://www.w3.org/ns/shacl#name> "network coverage"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_networkCoverage> <http://www.w3.org/ns/shacl#path> <https://w3id.org/mobilitydcat-ap#networkCoverage> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_publisher> <http://www.w3.org/ns/shacl#description> "Entity that publishes the dataset. Raised to mandatory (1..1)."@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_publisher> <http://www.w3.org/ns/shacl#maxCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_publisher> <http://www.w3.org/ns/shacl#message> "Publisher is mandatory. Exactly one publisher must be provided"@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_publisher> <http://www.w3.org/ns/shacl#description> "Entity that publishes the dataset. Raised to mandatory; maxCount 1 inherited from DCAT-AP."@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_publisher> <http://www.w3.org/ns/shacl#message> "Publisher is mandatory"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_publisher> <http://www.w3.org/ns/shacl#minCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_publisher> <http://www.w3.org/ns/shacl#name> "publisher"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_publisher> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/publisher> .
@@ -406,11 +382,9 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_title> <http://www.w3.org/ns/shacl#description> "Name of the dataset. Repeated for parallel language versions (§12)."@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_title> <http://www.w3.org/ns/shacl#languageIn> _:cb1883136fe33758d9866969a05ee72ecb5ef6ec47d089171a4718fc852a4dee860 .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_title> <http://www.w3.org/ns/shacl#message> "Title is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_title> <http://www.w3.org/ns/shacl#minCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_title> <http://www.w3.org/ns/shacl#message> "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_title> <http://www.w3.org/ns/shacl#minLength> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_title> <http://www.w3.org/ns/shacl#name> "title"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_title> <http://www.w3.org/ns/shacl#nodeKind> <http://www.w3.org/ns/shacl#Literal> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_title> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/title> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_title> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Violation> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_title> <http://www.w3.org/ns/shacl#uniqueLang> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
@@ -436,10 +410,9 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape> <http://www.w3.org/ns/shacl#property> <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_title> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape> <http://www.w3.org/ns/shacl#targetClass> <http://www.w3.org/ns/dcat#Distribution> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_accessURL> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_accessURL> <http://www.w3.org/ns/shacl#description> "URL giving access to the Distribution. mobilityDCAT-AP adds maxCount 1 (1..1)."@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_accessURL> <http://www.w3.org/ns/shacl#description> "URL giving access to the Distribution. mobilityDCAT-AP adds maxCount 1; mandatory (minCount 1) inherited from DCAT-AP."@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_accessURL> <http://www.w3.org/ns/shacl#maxCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_accessURL> <http://www.w3.org/ns/shacl#message> "Access URL is mandatory. Exactly one must be provided"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_accessURL> <http://www.w3.org/ns/shacl#minCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_accessURL> <http://www.w3.org/ns/shacl#message> "Access URL can appear at most once"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_accessURL> <http://www.w3.org/ns/shacl#name> "access URL"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_accessURL> <http://www.w3.org/ns/shacl#path> <http://www.w3.org/ns/dcat#accessURL> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_accessURL> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Violation> .
@@ -478,7 +451,6 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_description> <http://www.w3.org/ns/shacl#message> "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_description> <http://www.w3.org/ns/shacl#minLength> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_description> <http://www.w3.org/ns/shacl#name> "description"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_description> <http://www.w3.org/ns/shacl#nodeKind> <http://www.w3.org/ns/shacl#Literal> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_description> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/description> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_description> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Warning> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_description> <http://www.w3.org/ns/shacl#uniqueLang> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
@@ -490,9 +462,8 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_downloadURL> <http://www.w3.org/ns/shacl#path> <http://www.w3.org/ns/dcat#downloadURL> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_downloadURL> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Info> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_format> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_format> <http://www.w3.org/ns/shacl#description> "Technical syntax of the delivered content. Raised to mandatory (1..1)."@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_format> <http://www.w3.org/ns/shacl#maxCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_format> <http://www.w3.org/ns/shacl#message> "Format is mandatory. Exactly one must be provided"@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_format> <http://www.w3.org/ns/shacl#description> "Technical syntax of the delivered content. Raised to mandatory; maxCount 1 inherited from DCAT-AP."@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_format> <http://www.w3.org/ns/shacl#message> "Format is mandatory"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_format> <http://www.w3.org/ns/shacl#minCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_format> <http://www.w3.org/ns/shacl#name> "format"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_format> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/format> .
@@ -505,9 +476,8 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_mobilityDataStandard> <http://www.w3.org/ns/shacl#path> <https://w3id.org/mobilitydcat-ap#mobilityDataStandard> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_mobilityDataStandard> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Violation> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_rights> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_rights> <http://www.w3.org/ns/shacl#description> "Rights statement about intellectual property rights. Raised to mandatory (1..1)."@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_rights> <http://www.w3.org/ns/shacl#maxCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_rights> <http://www.w3.org/ns/shacl#message> "Rights is mandatory. Exactly one rights statement must be provided"@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_rights> <http://www.w3.org/ns/shacl#description> "Rights statement about intellectual property rights. Raised to mandatory; maxCount 1 inherited from DCAT-AP."@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_rights> <http://www.w3.org/ns/shacl#message> "Rights is mandatory"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_rights> <http://www.w3.org/ns/shacl#minCount> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_rights> <http://www.w3.org/ns/shacl#name> "rights"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_rights> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/rights> .
@@ -529,10 +499,9 @@
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/shacl#PropertyShape> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_title> <http://www.w3.org/ns/shacl#description> "Name of the Distribution (§12) (0..n). Adds EU-language-tag check over the inherited DCAT-AP constraint."@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_title> <http://www.w3.org/ns/shacl#languageIn> _:cb14def9339c7e41387f4c969db9da861f4c671ef8168ccd1f1d738373744047c54 .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_title> <http://www.w3.org/ns/shacl#message> "Title must be a literal, must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
+<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_title> <http://www.w3.org/ns/shacl#message> "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_title> <http://www.w3.org/ns/shacl#minLength> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_title> <http://www.w3.org/ns/shacl#name> "title"@en .
-<https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_title> <http://www.w3.org/ns/shacl#nodeKind> <http://www.w3.org/ns/shacl#Literal> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_title> <http://www.w3.org/ns/shacl#path> <http://purl.org/dc/terms/title> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_title> <http://www.w3.org/ns/shacl#severity> <http://www.w3.org/ns/shacl#Warning> .
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_title> <http://www.w3.org/ns/shacl#uniqueLang> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .

@@ -494,7 +494,7 @@
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Title must be a literal, must not be empty, must have a valid EU language tag, and may have only one value per language"
+        "@value": "Title must not be empty, must have a valid EU language tag, and may have only one value per language"
       }
     ],
     "http://www.w3.org/ns/shacl#minLength": [
@@ -507,11 +507,6 @@
       {
         "@language": "en",
         "@value": "title"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#nodeKind": [
-      {
-        "@id": "http://www.w3.org/ns/shacl#Literal"
       }
     ],
     "http://www.w3.org/ns/shacl#path": [
@@ -1203,13 +1198,7 @@
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Title is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#minCount": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": 1
+        "@value": "Title must not be empty, must have a valid EU language tag, and may have only one value per language"
       }
     ],
     "http://www.w3.org/ns/shacl#minLength": [
@@ -1222,11 +1211,6 @@
       {
         "@language": "en",
         "@value": "title"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#nodeKind": [
-      {
-        "@id": "http://www.w3.org/ns/shacl#Literal"
       }
     ],
     "http://www.w3.org/ns/shacl#path": [
@@ -1297,7 +1281,7 @@
     "http://www.w3.org/ns/shacl#description": [
       {
         "@language": "en",
-        "@value": "URL giving access to the Distribution. mobilityDCAT-AP adds maxCount 1 (1..1)."
+        "@value": "URL giving access to the Distribution. mobilityDCAT-AP adds maxCount 1; mandatory (minCount 1) inherited from DCAT-AP."
       }
     ],
     "http://www.w3.org/ns/shacl#maxCount": [
@@ -1309,13 +1293,7 @@
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Access URL is mandatory. Exactly one must be provided"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#minCount": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": 1
+        "@value": "Access URL can appear at most once"
       }
     ],
     "http://www.w3.org/ns/shacl#name": [
@@ -1603,13 +1581,7 @@
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Description is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#minCount": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": 1
+        "@value": "Description must not be empty, must have a valid EU language tag, and may have only one value per language"
       }
     ],
     "http://www.w3.org/ns/shacl#minLength": [
@@ -1622,11 +1594,6 @@
       {
         "@language": "en",
         "@value": "description"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#nodeKind": [
-      {
-        "@id": "http://www.w3.org/ns/shacl#Literal"
       }
     ],
     "http://www.w3.org/ns/shacl#path": [
@@ -1787,11 +1754,6 @@
         "@value": "description"
       }
     ],
-    "http://www.w3.org/ns/shacl#nodeKind": [
-      {
-        "@id": "http://www.w3.org/ns/shacl#Literal"
-      }
-    ],
     "http://www.w3.org/ns/shacl#path": [
       {
         "@id": "http://purl.org/dc/terms/description"
@@ -1817,19 +1779,13 @@
     "http://www.w3.org/ns/shacl#description": [
       {
         "@language": "en",
-        "@value": "How often the delivered content is updated. Raised to mandatory (1..1)."
-      }
-    ],
-    "http://www.w3.org/ns/shacl#maxCount": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": 1
+        "@value": "How often the delivered content is updated. Raised to mandatory; maxCount 1 inherited from DCAT-AP."
       }
     ],
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Frequency is mandatory. Exactly one value must be provided"
+        "@value": "Frequency is mandatory"
       }
     ],
     "http://www.w3.org/ns/shacl#minCount": [
@@ -1908,19 +1864,13 @@
     "http://www.w3.org/ns/shacl#description": [
       {
         "@language": "en",
-        "@value": "Entity that publishes the dataset. Raised to mandatory (1..1)."
-      }
-    ],
-    "http://www.w3.org/ns/shacl#maxCount": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": 1
+        "@value": "Entity that publishes the dataset. Raised to mandatory; maxCount 1 inherited from DCAT-AP."
       }
     ],
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Publisher is mandatory. Exactly one publisher must be provided"
+        "@value": "Publisher is mandatory"
       }
     ],
     "http://www.w3.org/ns/shacl#minCount": [
@@ -2188,18 +2138,13 @@
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Identifier must be a literal and can appear at most once"
+        "@value": "Identifier can appear at most once"
       }
     ],
     "http://www.w3.org/ns/shacl#name": [
       {
         "@language": "en",
         "@value": "identifier"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#nodeKind": [
-      {
-        "@id": "http://www.w3.org/ns/shacl#Literal"
       }
     ],
     "http://www.w3.org/ns/shacl#path": [
@@ -2566,13 +2511,7 @@
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Description is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#minCount": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": 1
+        "@value": "Description must not be empty, must have a valid EU language tag, and may have only one value per language"
       }
     ],
     "http://www.w3.org/ns/shacl#minLength": [
@@ -2585,11 +2524,6 @@
       {
         "@language": "en",
         "@value": "description"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#nodeKind": [
-      {
-        "@id": "http://www.w3.org/ns/shacl#Literal"
       }
     ],
     "http://www.w3.org/ns/shacl#path": [
@@ -2679,7 +2613,7 @@
     "http://www.w3.org/ns/shacl#description": [
       {
         "@language": "en",
-        "@value": "A collection of datasets published separately but sharing characteristics. Reused from DCAT-AP v3; mobilityDCAT-AP raises publisher to mandatory and adds mobilityTheme."
+        "@value": "A collection of datasets published separately but sharing characteristics. Reused from DCAT-AP v3; mobilityDCAT-AP adds mobilityTheme."
       }
     ],
     "http://www.w3.org/ns/shacl#name": [
@@ -2694,9 +2628,6 @@
       },
       {
         "@id": "https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_mobilityTheme"
-      },
-      {
-        "@id": "https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_publisher"
       },
       {
         "@id": "https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_title"
@@ -2940,11 +2871,6 @@
         "@value": "keyword / tag"
       }
     ],
-    "http://www.w3.org/ns/shacl#nodeKind": [
-      {
-        "@id": "http://www.w3.org/ns/shacl#Literal"
-      }
-    ],
     "http://www.w3.org/ns/shacl#path": [
       {
         "@id": "http://www.w3.org/ns/dcat#keyword"
@@ -3048,13 +2974,7 @@
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Title is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#minCount": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": 1
+        "@value": "Title must not be empty, must have a valid EU language tag, and may have only one value per language"
       }
     ],
     "http://www.w3.org/ns/shacl#minLength": [
@@ -3067,11 +2987,6 @@
       {
         "@language": "en",
         "@value": "title"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#nodeKind": [
-      {
-        "@id": "http://www.w3.org/ns/shacl#Literal"
       }
     ],
     "http://www.w3.org/ns/shacl#path": [
@@ -3144,19 +3059,13 @@
     "http://www.w3.org/ns/shacl#description": [
       {
         "@language": "en",
-        "@value": "Rights statement about intellectual property rights. Raised to mandatory (1..1)."
-      }
-    ],
-    "http://www.w3.org/ns/shacl#maxCount": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": 1
+        "@value": "Rights statement about intellectual property rights. Raised to mandatory; maxCount 1 inherited from DCAT-AP."
       }
     ],
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Rights is mandatory. Exactly one rights statement must be provided"
+        "@value": "Rights is mandatory"
       }
     ],
     "http://www.w3.org/ns/shacl#minCount": [
@@ -3354,19 +3263,13 @@
     "http://www.w3.org/ns/shacl#description": [
       {
         "@language": "en",
-        "@value": "Main web page of the mobility data portal. Raised to mandatory (1..1)."
-      }
-    ],
-    "http://www.w3.org/ns/shacl#maxCount": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": 1
+        "@value": "Main web page of the mobility data portal. Raised to mandatory; maxCount 1 inherited from DCAT-AP."
       }
     ],
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Homepage is mandatory and must appear exactly once"
+        "@value": "Homepage is mandatory"
       }
     ],
     "http://www.w3.org/ns/shacl#minCount": [
@@ -3484,13 +3387,7 @@
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Title is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#minCount": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": 1
+        "@value": "Title must not be empty, must have a valid EU language tag, and may have only one value per language"
       }
     ],
     "http://www.w3.org/ns/shacl#minLength": [
@@ -3503,11 +3400,6 @@
       {
         "@language": "en",
         "@value": "title"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#nodeKind": [
-      {
-        "@id": "http://www.w3.org/ns/shacl#Literal"
       }
     ],
     "http://www.w3.org/ns/shacl#path": [
@@ -3778,13 +3670,7 @@
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Description is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#minCount": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": 1
+        "@value": "Description must not be empty, must have a valid EU language tag, and may have only one value per language"
       }
     ],
     "http://www.w3.org/ns/shacl#minLength": [
@@ -3797,11 +3683,6 @@
       {
         "@language": "en",
         "@value": "description"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#nodeKind": [
-      {
-        "@id": "http://www.w3.org/ns/shacl#Literal"
       }
     ],
     "http://www.w3.org/ns/shacl#path": [
@@ -4005,19 +3886,13 @@
     "http://www.w3.org/ns/shacl#description": [
       {
         "@language": "en",
-        "@value": "Date on which the metadata entry was included in the Catalogue (replaces dct:created). Raised to mandatory (1..1); the Temporal Literal datatype is inherited from DCAT-AP's DateOrDateTimeDataType shape."
-      }
-    ],
-    "http://www.w3.org/ns/shacl#maxCount": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": 1
+        "@value": "Date on which the metadata entry was included in the Catalogue (replaces dct:created). Raised to mandatory; maxCount 1 and the Temporal Literal datatype (DateOrDateTimeDataType shape) are inherited from DCAT-AP."
       }
     ],
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Listing date is mandatory. Exactly one value must be provided"
+        "@value": "Listing date is mandatory"
       }
     ],
     "http://www.w3.org/ns/shacl#minCount": [
@@ -4316,46 +4191,6 @@
     ]
   },
   {
-    "@id": "https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_publisher",
-    "@type": [
-      "http://www.w3.org/ns/shacl#PropertyShape"
-    ],
-    "http://www.w3.org/ns/shacl#description": [
-      {
-        "@language": "en",
-        "@value": "Entity that publishes the dataset series (0..1), as in DCAT-AP."
-      }
-    ],
-    "http://www.w3.org/ns/shacl#maxCount": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": 1
-      }
-    ],
-    "http://www.w3.org/ns/shacl#message": [
-      {
-        "@language": "en",
-        "@value": "Publisher can appear at most once"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#name": [
-      {
-        "@language": "en",
-        "@value": "publisher"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#path": [
-      {
-        "@id": "http://purl.org/dc/terms/publisher"
-      }
-    ],
-    "http://www.w3.org/ns/shacl#severity": [
-      {
-        "@id": "http://www.w3.org/ns/shacl#Info"
-      }
-    ]
-  },
-  {
     "@id": "https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Agent_Shape_affiliation",
     "@type": [
       "http://www.w3.org/ns/shacl#PropertyShape"
@@ -4544,19 +4379,13 @@
     "http://www.w3.org/ns/shacl#description": [
       {
         "@language": "en",
-        "@value": "Technical syntax of the delivered content. Raised to mandatory (1..1)."
-      }
-    ],
-    "http://www.w3.org/ns/shacl#maxCount": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#integer",
-        "@value": 1
+        "@value": "Technical syntax of the delivered content. Raised to mandatory; maxCount 1 inherited from DCAT-AP."
       }
     ],
     "http://www.w3.org/ns/shacl#message": [
       {
         "@language": "en",
-        "@value": "Format is mandatory. Exactly one must be provided"
+        "@value": "Format is mandatory"
       }
     ],
     "http://www.w3.org/ns/shacl#minCount": [
