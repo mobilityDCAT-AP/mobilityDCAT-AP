@@ -188,11 +188,9 @@
             </rdf:rest>
           </rdf:rest>
         </sh:languageIn>
-        <sh:message xml:lang="en">Description is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
-        <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
+        <sh:message xml:lang="en">Description must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
         <sh:minLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minLength>
         <sh:name xml:lang="en">description</sh:name>
-        <sh:nodeKind rdf:resource="http://www.w3.org/ns/shacl#Literal"/>
         <sh:path rdf:resource="http://purl.org/dc/terms/description"/>
         <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Violation"/>
         <sh:uniqueLang rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</sh:uniqueLang>
@@ -200,9 +198,8 @@
     </sh:property>
     <sh:property>
       <sh:PropertyShape rdf:about="https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Catalogue_Shape_homepage">
-        <sh:description xml:lang="en">Main web page of the mobility data portal. Raised to mandatory (1..1).</sh:description>
-        <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
-        <sh:message xml:lang="en">Homepage is mandatory and must appear exactly once</sh:message>
+        <sh:description xml:lang="en">Main web page of the mobility data portal. Raised to mandatory; maxCount 1 inherited from DCAT-AP.</sh:description>
+        <sh:message xml:lang="en">Homepage is mandatory</sh:message>
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:name xml:lang="en">homepage</sh:name>
         <sh:path rdf:resource="http://xmlns.com/foaf/0.1/homepage"/>
@@ -325,11 +322,9 @@
             </rdf:rest>
           </rdf:rest>
         </sh:languageIn>
-        <sh:message xml:lang="en">Title is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
-        <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
+        <sh:message xml:lang="en">Title must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
         <sh:minLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minLength>
         <sh:name xml:lang="en">title</sh:name>
-        <sh:nodeKind rdf:resource="http://www.w3.org/ns/shacl#Literal"/>
         <sh:path rdf:resource="http://purl.org/dc/terms/title"/>
         <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Violation"/>
         <sh:uniqueLang rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</sh:uniqueLang>
@@ -384,9 +379,8 @@
     <sh:name xml:lang="en">Dataset (mobilityDCAT-AP)</sh:name>
     <sh:property>
       <sh:PropertyShape rdf:about="https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_accrualPeriodicity">
-        <sh:description xml:lang="en">How often the delivered content is updated. Raised to mandatory (1..1).</sh:description>
-        <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
-        <sh:message xml:lang="en">Frequency is mandatory. Exactly one value must be provided</sh:message>
+        <sh:description xml:lang="en">How often the delivered content is updated. Raised to mandatory; maxCount 1 inherited from DCAT-AP.</sh:description>
+        <sh:message xml:lang="en">Frequency is mandatory</sh:message>
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:name xml:lang="en">frequency</sh:name>
         <sh:path rdf:resource="http://purl.org/dc/terms/accrualPeriodicity"/>
@@ -479,11 +473,9 @@
             </rdf:rest>
           </rdf:rest>
         </sh:languageIn>
-        <sh:message xml:lang="en">Description is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
-        <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
+        <sh:message xml:lang="en">Description must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
         <sh:minLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minLength>
         <sh:name xml:lang="en">description</sh:name>
-        <sh:nodeKind rdf:resource="http://www.w3.org/ns/shacl#Literal"/>
         <sh:path rdf:resource="http://purl.org/dc/terms/description"/>
         <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Violation"/>
         <sh:uniqueLang rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</sh:uniqueLang>
@@ -517,9 +509,8 @@
       <sh:PropertyShape rdf:about="https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_identifier">
         <sh:description xml:lang="en">Identifier for the dataset. Restricted to 0..1 in mobilityDCAT-AP (DCAT-AP allows 0..*). SHOULD be the URI from rdf:about.</sh:description>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
-        <sh:message xml:lang="en">Identifier must be a literal and can appear at most once</sh:message>
+        <sh:message xml:lang="en">Identifier can appear at most once</sh:message>
         <sh:name xml:lang="en">identifier</sh:name>
-        <sh:nodeKind rdf:resource="http://www.w3.org/ns/shacl#Literal"/>
         <sh:path rdf:resource="http://purl.org/dc/terms/identifier"/>
         <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Info"/>
       </sh:PropertyShape>
@@ -610,7 +601,6 @@
         <sh:message xml:lang="en">Keywords must not be empty and must have a valid EU language tag.</sh:message>
         <sh:minLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minLength>
         <sh:name xml:lang="en">keyword / tag</sh:name>
-        <sh:nodeKind rdf:resource="http://www.w3.org/ns/shacl#Literal"/>
         <sh:path rdf:resource="http://www.w3.org/ns/dcat#keyword"/>
         <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Warning"/>
       </sh:PropertyShape>
@@ -634,9 +624,8 @@
     </sh:property>
     <sh:property>
       <sh:PropertyShape rdf:about="https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Dataset_Shape_publisher">
-        <sh:description xml:lang="en">Entity that publishes the dataset. Raised to mandatory (1..1).</sh:description>
-        <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
-        <sh:message xml:lang="en">Publisher is mandatory. Exactly one publisher must be provided</sh:message>
+        <sh:description xml:lang="en">Entity that publishes the dataset. Raised to mandatory; maxCount 1 inherited from DCAT-AP.</sh:description>
+        <sh:message xml:lang="en">Publisher is mandatory</sh:message>
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:name xml:lang="en">publisher</sh:name>
         <sh:path rdf:resource="http://purl.org/dc/terms/publisher"/>
@@ -743,11 +732,9 @@
             </rdf:rest>
           </rdf:rest>
         </sh:languageIn>
-        <sh:message xml:lang="en">Title is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
-        <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
+        <sh:message xml:lang="en">Title must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
         <sh:minLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minLength>
         <sh:name xml:lang="en">title</sh:name>
-        <sh:nodeKind rdf:resource="http://www.w3.org/ns/shacl#Literal"/>
         <sh:path rdf:resource="http://purl.org/dc/terms/title"/>
         <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Violation"/>
         <sh:uniqueLang rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</sh:uniqueLang>
@@ -912,10 +899,9 @@
     <sh:name xml:lang="en">Distribution (mobilityDCAT-AP)</sh:name>
     <sh:property>
       <sh:PropertyShape rdf:about="https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_accessURL">
-        <sh:description xml:lang="en">URL giving access to the Distribution. mobilityDCAT-AP adds maxCount 1 (1..1).</sh:description>
+        <sh:description xml:lang="en">URL giving access to the Distribution. mobilityDCAT-AP adds maxCount 1; mandatory (minCount 1) inherited from DCAT-AP.</sh:description>
         <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
-        <sh:message xml:lang="en">Access URL is mandatory. Exactly one must be provided</sh:message>
-        <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
+        <sh:message xml:lang="en">Access URL can appear at most once</sh:message>
         <sh:name xml:lang="en">access URL</sh:name>
         <sh:path rdf:resource="http://www.w3.org/ns/dcat#accessURL"/>
         <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Violation"/>
@@ -1041,7 +1027,6 @@
         <sh:message xml:lang="en">Description must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
         <sh:minLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minLength>
         <sh:name xml:lang="en">description</sh:name>
-        <sh:nodeKind rdf:resource="http://www.w3.org/ns/shacl#Literal"/>
         <sh:path rdf:resource="http://purl.org/dc/terms/description"/>
         <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Warning"/>
         <sh:uniqueLang rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</sh:uniqueLang>
@@ -1059,9 +1044,8 @@
     </sh:property>
     <sh:property>
       <sh:PropertyShape rdf:about="https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_format">
-        <sh:description xml:lang="en">Technical syntax of the delivered content. Raised to mandatory (1..1).</sh:description>
-        <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
-        <sh:message xml:lang="en">Format is mandatory. Exactly one must be provided</sh:message>
+        <sh:description xml:lang="en">Technical syntax of the delivered content. Raised to mandatory; maxCount 1 inherited from DCAT-AP.</sh:description>
+        <sh:message xml:lang="en">Format is mandatory</sh:message>
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:name xml:lang="en">format</sh:name>
         <sh:path rdf:resource="http://purl.org/dc/terms/format"/>
@@ -1080,9 +1064,8 @@
     </sh:property>
     <sh:property>
       <sh:PropertyShape rdf:about="https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#Distribution_Shape_rights">
-        <sh:description xml:lang="en">Rights statement about intellectual property rights. Raised to mandatory (1..1).</sh:description>
-        <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
-        <sh:message xml:lang="en">Rights is mandatory. Exactly one rights statement must be provided</sh:message>
+        <sh:description xml:lang="en">Rights statement about intellectual property rights. Raised to mandatory; maxCount 1 inherited from DCAT-AP.</sh:description>
+        <sh:message xml:lang="en">Rights is mandatory</sh:message>
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:name xml:lang="en">rights</sh:name>
         <sh:path rdf:resource="http://purl.org/dc/terms/rights"/>
@@ -1185,10 +1168,9 @@
             </rdf:rest>
           </rdf:rest>
         </sh:languageIn>
-        <sh:message xml:lang="en">Title must be a literal, must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
+        <sh:message xml:lang="en">Title must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
         <sh:minLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minLength>
         <sh:name xml:lang="en">title</sh:name>
-        <sh:nodeKind rdf:resource="http://www.w3.org/ns/shacl#Literal"/>
         <sh:path rdf:resource="http://purl.org/dc/terms/title"/>
         <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Warning"/>
         <sh:uniqueLang rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</sh:uniqueLang>
@@ -1197,7 +1179,7 @@
     <sh:targetClass rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
   </sh:NodeShape>
   <sh:NodeShape rdf:about="https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape">
-    <sh:description xml:lang="en">A collection of datasets published separately but sharing characteristics. Reused from DCAT-AP v3; mobilityDCAT-AP raises publisher to mandatory and adds mobilityTheme.</sh:description>
+    <sh:description xml:lang="en">A collection of datasets published separately but sharing characteristics. Reused from DCAT-AP v3; mobilityDCAT-AP adds mobilityTheme.</sh:description>
     <sh:name xml:lang="en">Dataset Series (mobilityDCAT-AP)</sh:name>
     <sh:property>
       <sh:PropertyShape rdf:about="https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_description">
@@ -1275,11 +1257,9 @@
             </rdf:rest>
           </rdf:rest>
         </sh:languageIn>
-        <sh:message xml:lang="en">Description is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
-        <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
+        <sh:message xml:lang="en">Description must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
         <sh:minLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minLength>
         <sh:name xml:lang="en">description</sh:name>
-        <sh:nodeKind rdf:resource="http://www.w3.org/ns/shacl#Literal"/>
         <sh:path rdf:resource="http://purl.org/dc/terms/description"/>
         <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Violation"/>
         <sh:uniqueLang rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</sh:uniqueLang>
@@ -1290,16 +1270,6 @@
         <sh:description xml:lang="en">Mobility-related theme of the dataset series (0..n).</sh:description>
         <sh:name xml:lang="en">mobility theme</sh:name>
         <sh:path rdf:resource="https://w3id.org/mobilitydcat-ap#mobilityTheme"/>
-      </sh:PropertyShape>
-    </sh:property>
-    <sh:property>
-      <sh:PropertyShape rdf:about="https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#DatasetSeries_Shape_publisher">
-        <sh:description xml:lang="en">Entity that publishes the dataset series (0..1), as in DCAT-AP.</sh:description>
-        <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
-        <sh:message xml:lang="en">Publisher can appear at most once</sh:message>
-        <sh:name xml:lang="en">publisher</sh:name>
-        <sh:path rdf:resource="http://purl.org/dc/terms/publisher"/>
-        <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Info"/>
       </sh:PropertyShape>
     </sh:property>
     <sh:property>
@@ -1378,11 +1348,9 @@
             </rdf:rest>
           </rdf:rest>
         </sh:languageIn>
-        <sh:message xml:lang="en">Title is mandatory, must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
-        <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
+        <sh:message xml:lang="en">Title must not be empty, must have a valid EU language tag, and may have only one value per language</sh:message>
         <sh:minLength rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minLength>
         <sh:name xml:lang="en">title</sh:name>
-        <sh:nodeKind rdf:resource="http://www.w3.org/ns/shacl#Literal"/>
         <sh:path rdf:resource="http://purl.org/dc/terms/title"/>
         <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Violation"/>
         <sh:uniqueLang rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</sh:uniqueLang>
@@ -1567,9 +1535,8 @@
     </sh:property>
     <sh:property>
       <sh:PropertyShape rdf:about="https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes#CatalogueRecord_Shape_listingDate">
-        <sh:description xml:lang="en">Date on which the metadata entry was included in the Catalogue (replaces dct:created). Raised to mandatory (1..1); the Temporal Literal datatype is inherited from DCAT-AP's DateOrDateTimeDataType shape.</sh:description>
-        <sh:maxCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:maxCount>
-        <sh:message xml:lang="en">Listing date is mandatory. Exactly one value must be provided</sh:message>
+        <sh:description xml:lang="en">Date on which the metadata entry was included in the Catalogue (replaces dct:created). Raised to mandatory; maxCount 1 and the Temporal Literal datatype (DateOrDateTimeDataType shape) are inherited from DCAT-AP.</sh:description>
+        <sh:message xml:lang="en">Listing date is mandatory</sh:message>
         <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
         <sh:name xml:lang="en">listing date</sh:name>
         <sh:path rdf:resource="http://purl.org/dc/terms/issued"/>
