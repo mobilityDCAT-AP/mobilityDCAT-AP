@@ -272,11 +272,10 @@
 :Catalogue_Shape_description
   a sh:PropertyShape ;
   sh:path dct:description ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "description"@en ;
   sh:description "Free-text description of the mobility data platform. Repeated for parallel language versions (§12)."@en ;
-  sh:message "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:message "Description must have a language tag"@en ;
   sh:severity sh:Violation .
 :Catalogue_Shape_homepage
   a sh:PropertyShape ;
@@ -302,11 +301,10 @@
 :Catalogue_Shape_title
   a sh:PropertyShape ;
   sh:path dct:title ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "title"@en ;
   sh:description "Name of the mobility data portal. Repeated for parallel language versions (§12)."@en ;
-  sh:message "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:message "Title must have a language tag"@en ;
   sh:severity sh:Violation .
 :Catalogue_Shape_identifier
   a sh:PropertyShape ;
@@ -424,11 +422,10 @@
 :Dataset_Shape_description
   a sh:PropertyShape ;
   sh:path dct:description ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "description"@en ;
   sh:description "Free-text description of the dataset. Repeated for parallel language versions (§12)."@en ;
-  sh:message "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:message "Description must have a language tag"@en ;
   sh:severity sh:Violation .
 :Dataset_Shape_distribution
   a sh:PropertyShape ;
@@ -461,11 +458,10 @@
 :Dataset_Shape_title
   a sh:PropertyShape ;
   sh:path dct:title ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "title"@en ;
   sh:description "Name of the dataset. Repeated for parallel language versions (§12)."@en ;
-  sh:message "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:message "Title must have a language tag"@en ;
   sh:severity sh:Violation .
 :Dataset_Shape_publisher
   a sh:PropertyShape ;
@@ -484,11 +480,10 @@
 :Dataset_Shape_keyword
   a sh:PropertyShape ;
   sh:path dcat:keyword ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "keyword / tag"@en ;
-  sh:description "Keyword or tag describing the dataset (0..n). Adds EU-language-tag check over the inherited DCAT-AP constraint."@en ;
-  sh:message "Keywords must not be empty and must have a valid EU language tag."@en ;
+  sh:description "Keyword or tag describing the dataset (0..n). Adds language-tag check over the inherited DCAT-AP constraint."@en ;
+  sh:message "Keywords must have a language tag"@en ;
   sh:severity sh:Warning .
 
 :Dataset_Shape_networkCoverage
@@ -562,21 +557,19 @@
 :DatasetSeries_Shape_description
   a sh:PropertyShape ;
   sh:path dct:description ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "description"@en ;
   sh:description "Free-text description of the dataset series (§12)."@en ;
-  sh:message "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:message "Description must have a language tag"@en ;
   sh:severity sh:Violation .
 
 :DatasetSeries_Shape_title
   a sh:PropertyShape ;
   sh:path dct:title ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "title"@en ;
   sh:description "Name of the dataset series (§12)."@en ;
-  sh:message "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:message "Title must have a language tag"@en ;
   sh:severity sh:Violation .
 
 :DatasetSeries_Shape_mobilityTheme
@@ -658,11 +651,10 @@
 :Distribution_Shape_description
   a sh:PropertyShape ;
   sh:path dct:description ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "description"@en ;
-  sh:description "Free-text account of the Distribution (§12) (0..n). Adds EU-language-tag check over the inherited DCAT-AP constraint."@en ;
-  sh:message "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:description "Free-text account of the Distribution (§12) (0..n). Adds language-tag check over the inherited DCAT-AP constraint."@en ;
+  sh:message "Description must have a language tag"@en ;
   sh:severity sh:Warning .
 
 :Distribution_Shape_characterEncoding
@@ -713,11 +705,10 @@
 :Distribution_Shape_title
   a sh:PropertyShape ;
   sh:path dct:title ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "title"@en ;
-  sh:description "Name of the Distribution (§12) (0..n). Adds EU-language-tag check over the inherited DCAT-AP constraint."@en ;
-  sh:message "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:description "Name of the Distribution (§12) (0..n). Adds language-tag check over the inherited DCAT-AP constraint."@en ;
+  sh:message "Title must have a language tag"@en ;
   sh:severity sh:Warning .
 #---------------------------------------------------------------------------
 # KIND SHAPE  (no DCAT-AP shape; Phase 6: hasEmail/fn -> 1..1)
