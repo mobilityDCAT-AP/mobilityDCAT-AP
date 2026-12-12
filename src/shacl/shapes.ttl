@@ -274,7 +274,7 @@
   sh:path dct:description ;
   sh:datatype rdf:langString ;
   sh:name "description"@en ;
-  sh:description "Free-text description of the mobility data platform. Repeated for parallel language versions (§12)."@en ;
+  sh:description "Free-text description of the mobility data platform. Repeated for parallel language versions (see Accessibility and Multilingual Aspects)."@en ;
   sh:message "Description must have a language tag"@en ;
   sh:severity sh:Violation .
 :Catalogue_Shape_homepage
@@ -303,7 +303,7 @@
   sh:path dct:title ;
   sh:datatype rdf:langString ;
   sh:name "title"@en ;
-  sh:description "Name of the mobility data portal. Repeated for parallel language versions (§12)."@en ;
+  sh:description "Name of the mobility data portal. Repeated for parallel language versions (see Accessibility and Multilingual Aspects)."@en ;
   sh:message "Title must have a language tag"@en ;
   sh:severity sh:Violation .
 :Catalogue_Shape_identifier
@@ -424,7 +424,7 @@
   sh:path dct:description ;
   sh:datatype rdf:langString ;
   sh:name "description"@en ;
-  sh:description "Free-text description of the dataset. Repeated for parallel language versions (§12)."@en ;
+  sh:description "Free-text description of the dataset. Repeated for parallel language versions (see Accessibility and Multilingual Aspects)."@en ;
   sh:message "Description must have a language tag"@en ;
   sh:severity sh:Violation .
 :Dataset_Shape_distribution
@@ -460,7 +460,7 @@
   sh:path dct:title ;
   sh:datatype rdf:langString ;
   sh:name "title"@en ;
-  sh:description "Name of the dataset. Repeated for parallel language versions (§12)."@en ;
+  sh:description "Name of the dataset. Repeated for parallel language versions (see Accessibility and Multilingual Aspects)."@en ;
   sh:message "Title must have a language tag"@en ;
   sh:severity sh:Violation .
 :Dataset_Shape_publisher
@@ -559,7 +559,7 @@
   sh:path dct:description ;
   sh:datatype rdf:langString ;
   sh:name "description"@en ;
-  sh:description "Free-text description of the dataset series (§12)."@en ;
+  sh:description "Free-text description of the dataset series (see Accessibility and Multilingual Aspects)."@en ;
   sh:message "Description must have a language tag"@en ;
   sh:severity sh:Violation .
 
@@ -568,7 +568,7 @@
   sh:path dct:title ;
   sh:datatype rdf:langString ;
   sh:name "title"@en ;
-  sh:description "Name of the dataset series (§12)."@en ;
+  sh:description "Name of the dataset series (see Accessibility and Multilingual Aspects)."@en ;
   sh:message "Title must have a language tag"@en ;
   sh:severity sh:Violation .
 
@@ -653,7 +653,7 @@
   sh:path dct:description ;
   sh:datatype rdf:langString ;
   sh:name "description"@en ;
-  sh:description "Free-text account of the Distribution (§12) (0..n). Adds language-tag check over the inherited DCAT-AP constraint."@en ;
+  sh:description "Free-text account of the Distribution (see Accessibility and Multilingual Aspects) (0..n). Adds language-tag check over the inherited DCAT-AP constraint."@en ;
   sh:message "Description must have a language tag"@en ;
   sh:severity sh:Warning .
 
@@ -675,7 +675,7 @@
   a sh:PropertyShape ;
   sh:path mobilitydcatap:dataFormatNotes ; sh:nodeKind sh:Literal ;
   sh:name "data format notes"@en ;
-  sh:description "Additional textual information about the format. Repeated for parallel language versions (§12) (0..*)."@en ;
+  sh:description "Additional textual information about the format. Repeated for parallel language versions (see Accessibility and Multilingual Aspects) (0..*)."@en ;
   sh:message "Data format notes must be a literal"@en ;
   sh:severity sh:Info .
 :Distribution_Shape_downloadURL
@@ -707,7 +707,7 @@
   sh:path dct:title ;
   sh:datatype rdf:langString ;
   sh:name "title"@en ;
-  sh:description "Name of the Distribution (§12) (0..n). Adds language-tag check over the inherited DCAT-AP constraint."@en ;
+  sh:description "Name of the Distribution (see Accessibility and Multilingual Aspects) (0..n). Adds language-tag check over the inherited DCAT-AP constraint."@en ;
   sh:message "Title must have a language tag"@en ;
   sh:severity sh:Warning .
 #---------------------------------------------------------------------------
@@ -759,7 +759,7 @@
   a sh:PropertyShape ;
   sh:path vcard:organization-name ; sh:maxCount 1 ; sh:nodeKind sh:Literal ;
   sh:name "affiliation"@en ;
-  sh:description "Affiliation of the Kind (§12) (0..1)."@en ;
+  sh:description "Affiliation of the Kind (see Accessibility and Multilingual Aspects) (0..1)."@en ;
   sh:message "Affiliation must be a literal and can appear at most once"@en ;
   sh:severity sh:Info .
 :Kind_Shape_hasTelephone
@@ -807,7 +807,7 @@
   a sh:PropertyShape ;
   sh:path skos:prefLabel ; sh:nodeKind sh:Literal ;
   sh:name "geographic name"@en ;
-  sh:description "Preferred label of the Location (§12). geoDCAT-AP addition (0..n)."@en ;
+  sh:description "Preferred label of the Location (see Accessibility and Multilingual Aspects). geoDCAT-AP addition (0..n)."@en ;
   sh:message "Geographic name must be a literal"@en ;
   sh:severity sh:Info .
 #---------------------------------------------------------------------------
@@ -834,7 +834,7 @@
   a sh:PropertyShape ;
   sh:path dct:title ; sh:nodeKind sh:Literal ;
   sh:name "title"@en ;
-  sh:description "A name given to the mobility data standard (§12) (0..*)."@en ;
+  sh:description "A name given to the mobility data standard (see Accessibility and Multilingual Aspects) (0..*)."@en ;
   sh:message "Title must be a literal"@en ;
   sh:severity sh:Info .
 :MobilityDataStandard_Shape_version
@@ -908,6 +908,6 @@
   a sh:PropertyShape ;
   sh:path dct:description ; sh:nodeKind sh:Literal ;
   sh:name "rights statement text"@en ;
-  sh:description "Free-text rights statement (path changed from rdfs:label to dct:description). Repeated for parallel language versions (§12) (0..n)."@en ;
+  sh:description "Free-text rights statement (path changed from rdfs:label to dct:description). Repeated for parallel language versions (see Accessibility and Multilingual Aspects) (0..n)."@en ;
   sh:message "Rights statement text must be a literal"@en ;
   sh:severity sh:Warning .
