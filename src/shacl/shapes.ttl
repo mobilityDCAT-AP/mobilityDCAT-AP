@@ -525,7 +525,7 @@
   sh:name "identifier"@en ;
   sh:description "Identifier for the dataset. Restricted to 0..1 in mobilityDCAT-AP (DCAT-AP allows 0..*). SHOULD be the URI from rdf:about."@en ;
   sh:message "Identifier can appear at most once"@en ;
-  sh:severity sh:Info .
+  sh:severity sh:Violation .
 
 :Dataset_Shape_intendedInformationService
   a sh:PropertyShape ;
