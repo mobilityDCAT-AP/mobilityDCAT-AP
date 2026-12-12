@@ -36,8 +36,8 @@
 #        distribution, frequency, publisher, format, rights, etc.).
 #    (2) Cardinality changes vs DCAT-AP (Agent contact props -> 0..1;
 #        Kind hasEmail/fn -> 1..1; selected maxCount additions).
-#    (3) Added validation on inherited properties (EU language tag /
-#        uniqueLang / minLength on title, description, keyword).
+#    (3) Added validation on inherited properties (language tag on title,
+#        description, keyword).
 #    (4) mobilityDCAT-AP / geoDCAT-AP properties and classes not present
 #        in DCAT-AP (mobilityTheme, Assessment, MobilityDataStandard,
 #        Kind, Address, QualityAnnotation, RightsStatement, etc.).
@@ -272,11 +272,10 @@
 :Catalogue_Shape_description
   a sh:PropertyShape ;
   sh:path dct:description ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "description"@en ;
-  sh:description "Free-text description of the mobility data platform. Repeated for parallel language versions (§12)."@en ;
-  sh:message "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:description "Free-text description of the mobility data platform. Repeated for parallel language versions (see Accessibility and Multilingual Aspects)."@en ;
+  sh:message "Description must have a language tag"@en ;
   sh:severity sh:Violation .
 :Catalogue_Shape_homepage
   a sh:PropertyShape ;
@@ -302,11 +301,10 @@
 :Catalogue_Shape_title
   a sh:PropertyShape ;
   sh:path dct:title ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "title"@en ;
-  sh:description "Name of the mobility data portal. Repeated for parallel language versions (§12)."@en ;
-  sh:message "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:description "Name of the mobility data portal. Repeated for parallel language versions (see Accessibility and Multilingual Aspects)."@en ;
+  sh:message "Title must have a language tag"@en ;
   sh:severity sh:Violation .
 :Catalogue_Shape_identifier
   a sh:PropertyShape ;
@@ -424,11 +422,10 @@
 :Dataset_Shape_description
   a sh:PropertyShape ;
   sh:path dct:description ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "description"@en ;
-  sh:description "Free-text description of the dataset. Repeated for parallel language versions (§12)."@en ;
-  sh:message "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:description "Free-text description of the dataset. Repeated for parallel language versions (see Accessibility and Multilingual Aspects)."@en ;
+  sh:message "Description must have a language tag"@en ;
   sh:severity sh:Violation .
 :Dataset_Shape_distribution
   a sh:PropertyShape ;
@@ -461,11 +458,10 @@
 :Dataset_Shape_title
   a sh:PropertyShape ;
   sh:path dct:title ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "title"@en ;
-  sh:description "Name of the dataset. Repeated for parallel language versions (§12)."@en ;
-  sh:message "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:description "Name of the dataset. Repeated for parallel language versions (see Accessibility and Multilingual Aspects)."@en ;
+  sh:message "Title must have a language tag"@en ;
   sh:severity sh:Violation .
 :Dataset_Shape_publisher
   a sh:PropertyShape ;
@@ -484,11 +480,10 @@
 :Dataset_Shape_keyword
   a sh:PropertyShape ;
   sh:path dcat:keyword ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "keyword / tag"@en ;
-  sh:description "Keyword or tag describing the dataset (0..n). Adds EU-language-tag check over the inherited DCAT-AP constraint."@en ;
-  sh:message "Keywords must not be empty and must have a valid EU language tag."@en ;
+  sh:description "Keyword or tag describing the dataset (0..n). Adds language-tag check over the inherited DCAT-AP constraint."@en ;
+  sh:message "Keywords must have a language tag"@en ;
   sh:severity sh:Warning .
 
 :Dataset_Shape_networkCoverage
@@ -530,7 +525,7 @@
   sh:name "identifier"@en ;
   sh:description "Identifier for the dataset. Restricted to 0..1 in mobilityDCAT-AP (DCAT-AP allows 0..*). SHOULD be the URI from rdf:about."@en ;
   sh:message "Identifier can appear at most once"@en ;
-  sh:severity sh:Info .
+  sh:severity sh:Violation .
 
 :Dataset_Shape_intendedInformationService
   a sh:PropertyShape ;
@@ -562,21 +557,19 @@
 :DatasetSeries_Shape_description
   a sh:PropertyShape ;
   sh:path dct:description ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "description"@en ;
-  sh:description "Free-text description of the dataset series (§12)."@en ;
-  sh:message "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:description "Free-text description of the dataset series (see Accessibility and Multilingual Aspects)."@en ;
+  sh:message "Description must have a language tag"@en ;
   sh:severity sh:Violation .
 
 :DatasetSeries_Shape_title
   a sh:PropertyShape ;
   sh:path dct:title ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "title"@en ;
-  sh:description "Name of the dataset series (§12)."@en ;
-  sh:message "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:description "Name of the dataset series (see Accessibility and Multilingual Aspects)."@en ;
+  sh:message "Title must have a language tag"@en ;
   sh:severity sh:Violation .
 
 :DatasetSeries_Shape_mobilityTheme
@@ -658,11 +651,10 @@
 :Distribution_Shape_description
   a sh:PropertyShape ;
   sh:path dct:description ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "description"@en ;
-  sh:description "Free-text account of the Distribution (§12) (0..n). Adds EU-language-tag check over the inherited DCAT-AP constraint."@en ;
-  sh:message "Description must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:description "Free-text account of the Distribution (see Accessibility and Multilingual Aspects) (0..n). Adds language-tag check over the inherited DCAT-AP constraint."@en ;
+  sh:message "Description must have a language tag"@en ;
   sh:severity sh:Warning .
 
 :Distribution_Shape_characterEncoding
@@ -683,7 +675,7 @@
   a sh:PropertyShape ;
   sh:path mobilitydcatap:dataFormatNotes ; sh:nodeKind sh:Literal ;
   sh:name "data format notes"@en ;
-  sh:description "Additional textual information about the format. Repeated for parallel language versions (§12) (0..*)."@en ;
+  sh:description "Additional textual information about the format. Repeated for parallel language versions (see Accessibility and Multilingual Aspects) (0..*)."@en ;
   sh:message "Data format notes must be a literal"@en ;
   sh:severity sh:Info .
 :Distribution_Shape_downloadURL
@@ -713,11 +705,10 @@
 :Distribution_Shape_title
   a sh:PropertyShape ;
   sh:path dct:title ;
-  sh:languageIn ("bg" "cs" "da" "de" "el" "en" "es" "et" "fi" "fr" "ga" "hr" "hu" "it" "lt" "lv" "mt" "nl" "pl" "pt" "ro" "sk" "sl" "sv") ;
-  sh:uniqueLang true ; sh:minLength 1 ;
+  sh:datatype rdf:langString ;
   sh:name "title"@en ;
-  sh:description "Name of the Distribution (§12) (0..n). Adds EU-language-tag check over the inherited DCAT-AP constraint."@en ;
-  sh:message "Title must not be empty, must have a valid EU language tag, and may have only one value per language"@en ;
+  sh:description "Name of the Distribution (see Accessibility and Multilingual Aspects) (0..n). Adds language-tag check over the inherited DCAT-AP constraint."@en ;
+  sh:message "Title must have a language tag"@en ;
   sh:severity sh:Warning .
 #---------------------------------------------------------------------------
 # KIND SHAPE  (no DCAT-AP shape; Phase 6: hasEmail/fn -> 1..1)
@@ -768,7 +759,7 @@
   a sh:PropertyShape ;
   sh:path vcard:organization-name ; sh:maxCount 1 ; sh:nodeKind sh:Literal ;
   sh:name "affiliation"@en ;
-  sh:description "Affiliation of the Kind (§12) (0..1)."@en ;
+  sh:description "Affiliation of the Kind (see Accessibility and Multilingual Aspects) (0..1)."@en ;
   sh:message "Affiliation must be a literal and can appear at most once"@en ;
   sh:severity sh:Info .
 :Kind_Shape_hasTelephone
@@ -816,7 +807,7 @@
   a sh:PropertyShape ;
   sh:path skos:prefLabel ; sh:nodeKind sh:Literal ;
   sh:name "geographic name"@en ;
-  sh:description "Preferred label of the Location (§12). geoDCAT-AP addition (0..n)."@en ;
+  sh:description "Preferred label of the Location (see Accessibility and Multilingual Aspects). geoDCAT-AP addition (0..n)."@en ;
   sh:message "Geographic name must be a literal"@en ;
   sh:severity sh:Info .
 #---------------------------------------------------------------------------
@@ -843,7 +834,7 @@
   a sh:PropertyShape ;
   sh:path dct:title ; sh:nodeKind sh:Literal ;
   sh:name "title"@en ;
-  sh:description "A name given to the mobility data standard (§12) (0..*)."@en ;
+  sh:description "A name given to the mobility data standard (see Accessibility and Multilingual Aspects) (0..*)."@en ;
   sh:message "Title must be a literal"@en ;
   sh:severity sh:Info .
 :MobilityDataStandard_Shape_version
@@ -917,6 +908,6 @@
   a sh:PropertyShape ;
   sh:path dct:description ; sh:nodeKind sh:Literal ;
   sh:name "rights statement text"@en ;
-  sh:description "Free-text rights statement (path changed from rdfs:label to dct:description). Repeated for parallel language versions (§12) (0..n)."@en ;
+  sh:description "Free-text rights statement (path changed from rdfs:label to dct:description). Repeated for parallel language versions (see Accessibility and Multilingual Aspects) (0..n)."@en ;
   sh:message "Rights statement text must be a literal"@en ;
   sh:severity sh:Warning .
