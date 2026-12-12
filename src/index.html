@@ -1091,7 +1091,7 @@ The serialisation files are available in the releases subfolder of the <a href="
 
 <h2>Rationale: extend DCAT-AP, do not re-encode it</h2>
 
-<p>mobilityDCAT-AP does not repeat constraints that DCAT-AP 3.0.1 already defines. Where DCAT-AP constrains a property as mobilityDCAT-AP requires, that constraint is inherited and left in DCAT-AP. A constraint appears in the mobilityDCAT-AP shapes only where mobilityDCAT-AP is stricter than, or adds to, DCAT-AP — that is, to make an optional property mandatory, tighten a cardinality, add a check such as an EU language tag, or introduce a class or property DCAT-AP does not have. This keeps the shapes focused on what is specific to mobilityDCAT-AP and avoids reporting the same issue twice.</p>
+<p>mobilityDCAT-AP does not repeat constraints that DCAT-AP 3.0.1 already defines. Where DCAT-AP constrains a property as mobilityDCAT-AP requires, that constraint is inherited and left in DCAT-AP. A constraint appears in the mobilityDCAT-AP shapes only where mobilityDCAT-AP is stricter than, or adds to, DCAT-AP — that is, to make an optional property mandatory, tighten a cardinality, add a check such as a language tag, or introduce a class or property DCAT-AP does not have. This keeps the shapes focused on what is specific to mobilityDCAT-AP and avoids reporting the same issue twice.</p>
 
 <p>Because imported and local constraints apply together, the shapes can make a rule stricter but cannot loosen an inherited one. In the few cases where the DCAT-AP shapes are stricter than the mobilityDCAT-AP text intends, the inherited rule prevails; these are noted in the specification and raised with the DCAT-AP maintainers rather than worked around.</p>
 

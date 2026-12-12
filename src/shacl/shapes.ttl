@@ -36,8 +36,8 @@
 #        distribution, frequency, publisher, format, rights, etc.).
 #    (2) Cardinality changes vs DCAT-AP (Agent contact props -> 0..1;
 #        Kind hasEmail/fn -> 1..1; selected maxCount additions).
-#    (3) Added validation on inherited properties (EU language tag /
-#        uniqueLang / minLength on title, description, keyword).
+#    (3) Added validation on inherited properties (language tag on title,
+#        description, keyword).
 #    (4) mobilityDCAT-AP / geoDCAT-AP properties and classes not present
 #        in DCAT-AP (mobilityTheme, Assessment, MobilityDataStandard,
 #        Kind, Address, QualityAnnotation, RightsStatement, etc.).
