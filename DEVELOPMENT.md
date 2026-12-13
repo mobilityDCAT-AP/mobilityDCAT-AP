@@ -53,8 +53,8 @@ scoop install mise
 Changes can also be made entirely on the GitHub website: edit the files under
 `src/` in a new branch and open a pull request, as in `PROCEDURES.md`, section
 [Edit the current draft](PROCEDURES.md#edit-the-current-draft).
-`build-check.yml` then builds the branch and attaches the rendered `dist/` to
-the run as the artifact `spec-dist`. It runs the same checks as
+`build-check.yml` then builds the pull request and attaches the rendered
+`dist/` to the run as the artifact `spec-dist`. It runs the same checks as
 `mise run lint`, but a failed check does not fail the run, so read the check
 step in the run log.
 

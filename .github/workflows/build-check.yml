@@ -6,14 +6,23 @@ run-name: "Check ${{ github.event_name == 'pull_request' && format('PR #{0} ({1}
 # artifact, so the rendered spec can be downloaded and reviewed.
 #
 # Triggered on:
-#   - push to any branch except main and release/* (those have their own
-#     build-and-publish workflows)
 #   - pull requests targeting main or a release/* branch
+#   - push to any branch except main and release/*, in a fork only
 #   - manual run from any branch
 #
-# A push to a branch with an open pull request would otherwise build twice;
-# the concurrency group keys on the branch name so the newer run cancels the
-# older one.
+# In this repository a push builds nothing: the job is skipped. Every change
+# reaches main or a release/* branch through a pull request, and the pull
+# request run builds the merge of the branch into its base. Building the
+# push as well would build each commit of a pull request twice. To build a
+# branch here that has no pull request, run the workflow manually on it.
+#
+# In a fork, a push builds the branch, so a contributor gets a build before
+# opening a pull request. The pull request run happens here, in another
+# repository, so the two never build the same commit twice in one place.
+#
+# The concurrency group keys on the ref: refs/pull/<number>/merge for a pull
+# request, refs/heads/<branch> for a push or a manual run. A newer push to a
+# pull request cancels the run of the commit it replaces.
 
 on:
   push:
@@ -43,7 +52,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: build-check-${{ github.head_ref || github.ref_name }}
+  group: build-check-${{ github.ref }}
   cancel-in-progress: true
 
 permissions:
@@ -51,6 +60,7 @@ permissions:
 
 jobs:
   build:
+    if: github.event_name != 'push' || github.event.repository.fork
     uses: ./.github/workflows/reusable-build.yml
     with:
       draft_label: "an unpublished build of ${{ github.event_name == 'pull_request' && format('pull request #{0}', github.event.number) || github.ref_name }}"

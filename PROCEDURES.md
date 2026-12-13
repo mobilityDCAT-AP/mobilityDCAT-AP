@@ -63,30 +63,39 @@ normal, everyday case.
    toolchain, see its section
    [Without a local toolchain](DEVELOPMENT.md#without-a-local-toolchain).
 
-3. Push the branch. `build-check.yml` runs the full build pipeline and
-   **publishes nothing**. The built `dist/` is uploaded as a run artifact named
-   `spec-dist`, so the rendered page can be reviewed: open the run in the
-   Actions tab and download it from the Artifacts section of the run page.
+3. Push the branch:
 
    ```sh
    git push -u origin fix/distribution-table
    ```
 
-   With `gh`, find the run, follow it and download the artifact:
+   In a fork, the push runs `build-check.yml` in the fork, once Actions are
+   enabled there, so the branch is built before any pull request; the run and
+   its artifact are in the fork's Actions tab. In the upstream repository, a
+   push builds nothing: the run shows the job as skipped. To have a branch
+   there built before opening a pull request, open a draft pull request, or
+   run `build-check.yml` manually on the branch: in the Actions tab, or with
+   `gh workflow run build-check.yml --ref fix/distribution-table`.
 
-   ```sh
-   gh run list --branch fix/distribution-table   # run IDs
-   gh run watch <run-id>
-   gh run download <run-id> -n spec-dist -D spec-dist
-   ```
-
-4. Open a pull request against `main`. `build-check.yml` runs again for the pull
-   request; its concurrency group cancels the older run of the same branch. The
-   push run then shows as cancelled on the branch, which is expected.
+4. Open a pull request against `main`. `build-check.yml` builds the merge of
+   the branch into `main`, runs the full build pipeline and **publishes
+   nothing**. Each later push to the branch builds again, and cancels the run
+   of the commit it replaces. The built `dist/` is uploaded as a run artifact
+   named `spec-dist`, so the rendered page can be reviewed: open the run from
+   the pull request's checks, or in the Actions tab, and download it from the
+   Artifacts section of the run page.
 
    From a fork, `gh pr create` targets the upstream repository by default. Pass
    `--repo` and `--base` to choose another one, or pick the base repository in
    the web form.
+
+   With `gh`, find the run, follow it and download the artifact:
+
+   ```sh
+   gh run list --workflow build-check.yml --branch fix/distribution-table
+   gh run watch <run-id>
+   gh run download <run-id> -n spec-dist -D spec-dist
+   ```
 
 5. Merge. `build-main.yml` then builds `main` and publishes it to
    `drafts/latest/`, replacing what was there.
@@ -195,9 +204,10 @@ next round.
 
    To have the release values reviewed before they are published, push the
    same commit to a branch with another name first, for example
-   `git push origin release/3.0.0:prepare/3.0.0`. `build-check.yml` builds it
-   without publishing, and the built `dist/` is attached to the run. Delete
-   that branch once the release branch is pushed:
+   `git push origin release/3.0.0:prepare/3.0.0`, and run `build-check.yml`
+   on it: `gh workflow run build-check.yml --ref prepare/3.0.0`, or from the
+   Actions tab. It builds without publishing, and the built `dist/` is attached
+   to the run. Delete that branch once the release branch is pushed:
    `git push origin --delete prepare/3.0.0`.
 
 4. `build-release.yml` extracts the version from the branch name, validates it
@@ -480,9 +490,8 @@ correction, or `release/*` is protected against direct pushes.
    ```
 
    `build-check.yml` builds the pull request and publishes nothing; the built
-   `dist/` is attached to the run for review. As in
-   [Edit the current draft](#edit-the-current-draft), the earlier run for the
-   branch push shows as cancelled among the pull request's checks.
+   `dist/` is attached to the run for review, as in
+   [Edit the current draft](#edit-the-current-draft).
 
    With `gh`, set the base explicitly; from a fork, add `--repo` as well:
 
@@ -505,7 +514,7 @@ correction, or `release/*` is protected against direct pushes.
 
 | Ref you push | Workflow | `gh-pages` directory |
 |--------------|----------|----------------------|
-| any other branch, or a PR | `build-check.yml` | nothing; `dist/` as a run artifact |
+| a pull request; another branch, in a fork or by a manual run | `build-check.yml` | nothing; `dist/` as a run artifact |
 | `main` | `build-main.yml` | `drafts/latest/` |
 | `draft/X.Y.Z-draft.N[.C]` tag | `build-draft.yml` | `drafts/X.Y.Z-draft.N[.C]/` |
 | `release/X.Y.Z` branch | `build-release.yml` | `releases/X.Y.Z/`, plus `releases/latest/` if marked |
