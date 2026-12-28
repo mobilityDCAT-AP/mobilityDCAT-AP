@@ -47,7 +47,8 @@
 #   deprecated-uris.ttl; base vocabulary owl:imports -> imports.ttl.
 #
 # NOTES:
-#   - Property locn:geometry changed range to locn:Geometry in DCAT-AP 3.0.1
+#   - Location locn:geometry: the spec range is locn:Geometry, but the
+#     DCAT-AP 3.0.1 SHACL accepts only a literal (#302, point 5).
 #   - PeriodOfTime start/endDate: the "Temporal Literal" datatype equals
 #     DCAT-AP's DateOrDateTimeDataType (date/dateTime/gYear/gYearMonth),
 #     so it is inherited; no PeriodOfTime shape is restated here.
@@ -55,7 +56,8 @@
 #     but the DCAT-AP 3.0.1 SHACL caps it at maxCount 1, and that cap is
 #     inherited through the import (a looser cardinality cannot be relaxed
 #     by a delta). DCAT-AP's SHACL is not aligned with the text in their
-#     ReSpec page here; to be reported to the DCAT-AP maintainers.
+#     ReSpec page here; fixed in the DCAT-AP 3.0.2 Candidate
+#     (SEMICeu/DCAT-AP#446).
 #=========================================================================
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/shapes>
   a owl:Ontology , adms:Asset ;
@@ -213,6 +215,52 @@
 :Address_Shape_thoroughfare
   a sh:PropertyShape ;
   sh:path locn:thoroughfare ; sh:nodeKind sh:Literal ; sh:maxCount 1 ;
+  sh:name "street address"@en ;
+  sh:description "The street name and civic number of an Address."@en ;
+  sh:message "Street address must be a literal and can appear at most once"@en ;
+  sh:severity sh:Info .
+:VcardAddress_Shape
+  a sh:NodeShape ;
+  sh:targetClass vcard:Address ;
+  sh:name "Address (vCard, mobilityDCAT-AP)"@en ;
+  sh:description "Postal address of a Kind (contact point). Analogous to geoDCAT-AP v3.0.0 additions."@en ;
+  sh:property
+    :VcardAddress_Shape_countryName ,
+    :VcardAddress_Shape_region ,
+    :VcardAddress_Shape_postalCode ,
+    :VcardAddress_Shape_locality ,
+    :VcardAddress_Shape_streetAddress .
+:VcardAddress_Shape_countryName
+  a sh:PropertyShape ;
+  sh:path vcard:country-name ; sh:nodeKind sh:Literal ; sh:maxCount 1 ;
+  sh:name "country"@en ;
+  sh:description "The country of an Address."@en ;
+  sh:message "Country must be a literal and can appear at most once"@en ;
+  sh:severity sh:Info .
+:VcardAddress_Shape_region
+  a sh:PropertyShape ;
+  sh:path vcard:region ; sh:nodeKind sh:Literal ; sh:maxCount 1 ;
+  sh:name "administrative area"@en ;
+  sh:description "The administrative area of an Address (province, county, region, or state)."@en ;
+  sh:message "Administrative area must be a literal and can appear at most once"@en ;
+  sh:severity sh:Info .
+:VcardAddress_Shape_postalCode
+  a sh:PropertyShape ;
+  sh:path vcard:postal-code ; sh:nodeKind sh:Literal ; sh:maxCount 1 ;
+  sh:name "postal code"@en ;
+  sh:description "The postal code of an Address."@en ;
+  sh:message "Postal code must be a literal and can appear at most once"@en ;
+  sh:severity sh:Info .
+:VcardAddress_Shape_locality
+  a sh:PropertyShape ;
+  sh:path vcard:locality ; sh:nodeKind sh:Literal ; sh:maxCount 1 ;
+  sh:name "city"@en ;
+  sh:description "The city of an Address."@en ;
+  sh:message "City must be a literal and can appear at most once"@en ;
+  sh:severity sh:Info .
+:VcardAddress_Shape_streetAddress
+  a sh:PropertyShape ;
+  sh:path vcard:street-address ; sh:nodeKind sh:Literal ; sh:maxCount 1 ;
   sh:name "street address"@en ;
   sh:description "The street name and civic number of an Address."@en ;
   sh:message "Street address must be a literal and can appear at most once"@en ;
