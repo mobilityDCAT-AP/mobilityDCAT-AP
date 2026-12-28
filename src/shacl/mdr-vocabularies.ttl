@@ -231,6 +231,13 @@
         sh:message "format value must be a concept from the EU File Type table (skos:inScheme)."@en ;
         sh:severity sh:Violation
     ] ;
+    sh:property [
+        sh:path dct:language ;
+        sh:node :LanguageRestriction ; sh:nodeKind sh:IRI ;
+        sh:description "The language used in the distribution, taken from the EU Language authority table (http://publications.europa.eu/resource/authority/language). The value space is closed: only concepts from this vocabulary are allowed."@en ;
+        sh:message "language value must be a concept from the EU Language table (skos:inScheme)."@en ;
+        sh:severity sh:Violation
+    ] ;
         sh:property [
         sh:path adms:status ;
         sh:node :DistributionStatusRestriction ; sh:nodeKind sh:IRI ;
@@ -366,6 +373,16 @@
     ) ;
     sh:description "Values classify the theme of a mobility dataset series using the Mobility Theme controlled vocabulary (https://w3id.org/mobilitydcat-ap/mobility-theme), which is organised in two hierarchy levels: data content category and data content sub-category. At least one value must come from this vocabulary; if no applicable concept exists, use the 'other' value (https://w3id.org/mobilitydcat-ap/mobility-theme/other). Values outside the vocabulary are tolerated."@en ;
     sh:message "mobilityTheme should include at least one concept from the Mobility Theme vocabulary; use 'other' if none applies."@en ;
+    sh:severity sh:Warning .
+
+:DatasetSeries_Publisher_CV a sh:NodeShape ;
+    sh:targetClass dcat:DatasetSeries ;
+    sh:or (
+        [ sh:path dct:publisher ; sh:maxCount 0 ]
+        [ sh:path dct:publisher ; sh:qualifiedValueShape :CorporateBodyRestriction ; sh:qualifiedMinCount 1 ]
+    ) ;
+    sh:description "The entity responsible for publishing the dataset series, referenced from the EU Corporate body authority table (http://publications.europa.eu/resource/authority/corporate-body). Use of this vocabulary is recommended; other values, such as a national organisation not listed there, are tolerated."@en ;
+    sh:message "publisher should include at least one concept from the EU Corporate body table."@en ;
     sh:severity sh:Warning .
 
 :DatasetSeries_Spatial_CV a sh:NodeShape ;

@@ -5,6 +5,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <http://schema.org/> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix dqv: <http://www.w3.org/ns/dqv#> .
 @prefix oa: <http://www.w3.org/ns/oa#> .
@@ -27,18 +28,22 @@
 #     Licence Document       dct:identifier          (#165)
 #     Licence Document       rdfs:label              (#165)
 #     Mobility Data Standard mobilitydcatap:schema   (#153)
+#     Rights Statement       rdfs:label              (replaced by dct:description)
+#     Quality Annotation     oa:hasTarget            (inverse property)
 #
 # URI MIGRATION (mobility class; change-log alignment, not A.2):
 #     Mobility Data Standard owl:versionInfo -> dcat:version
 #
-# INHERITED (NOT restated — covered by DCAT-AP v3 deprecateduris.ttl loaded
-# alongside): PeriodOfTime schema:startDate/endDate; Dataset dct:hasVersion,
-# owl:versionInfo; Distribution adms:status codelist change.
-#   dct:isVersionOf on Dataset is also flagged by DCAT-AP; it is restated
-#   here because it is a mobilityDCAT-AP A.2 item. The overlap is intentional
-#   (a dataset using it draws a warning from both files).
-#     Rights Statement       rdfs:label              (replaced by dct:description)
-#     Quality Annotation     oa:hasTarget            (inverse property)
+# RESTATED FROM DCAT-AP (its deprecateduris.ttl lists them, but the shapes
+# there have no constraint and never report):
+#     Dataset                dct:hasVersion   -> dcat:hasVersion
+#     Dataset                owl:versionInfo  -> dcat:version
+#     Period of Time         schema:startDate -> dcat:startDate
+#     Period of Time         schema:endDate   -> dcat:endDate
+#
+# DCAT-AP's deprecateduris.ttl is NOT imported: its adms:status shape still
+# expects the old ADMS status list, so it warns about values from the EU
+# Distribution status table that spec 10.2.1 requires.
 #-------------------------------------------------------------------------
 <https://w3id.org/mobilitydcat-ap/releases/3.0.0/shacl/deprecated-uris>
     a owl:Ontology ;
@@ -78,6 +83,32 @@
         sh:maxCount 0 ;
         sh:severity sh:Warning ;
         sh:message "dct:isVersionOf is deprecated in mobilityDCAT-AP 3.0.0 (inverse property); use dcat:hasVersion on the related Dataset."@en
+    ], [
+        sh:path dct:hasVersion ;
+        sh:maxCount 0 ;
+        sh:severity sh:Warning ;
+        sh:message "dct:hasVersion is deprecated in DCAT-AP 3; use dcat:hasVersion."@en
+    ], [
+        sh:path owl:versionInfo ;
+        sh:maxCount 0 ;
+        sh:severity sh:Warning ;
+        sh:message "owl:versionInfo is deprecated on Dataset in DCAT-AP 3; use dcat:version."@en
+    ] .
+#--- Period of Time: schema.org dates deprecated by DCAT-AP
+:PeriodOfTimeDeprecation_Shape
+    a sh:NodeShape ;
+    rdfs:label "Period of Time deprecated properties (DCAT-AP 3)"@en ;
+    sh:targetClass dct:PeriodOfTime ;
+    sh:property [
+        sh:path schema:startDate ;
+        sh:maxCount 0 ;
+        sh:severity sh:Warning ;
+        sh:message "schema:startDate is deprecated in DCAT-AP 3; use dcat:startDate."@en
+    ], [
+        sh:path schema:endDate ;
+        sh:maxCount 0 ;
+        sh:severity sh:Warning ;
+        sh:message "schema:endDate is deprecated in DCAT-AP 3; use dcat:endDate."@en
     ] .
 #--- Distribution: mobilitydcatap:grammar deprecated
 :DistributionDeprecation_Shape
